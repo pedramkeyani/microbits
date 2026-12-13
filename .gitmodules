@@ -1,0 +1,6 @@
+[submodule "lab-digital-twin/upstream/RunPack"]
+	path = lab-digital-twin/upstream/RunPack
+	url = https://github.com/FordyceLab/RunPack.git
+[submodule "lab-digital-twin/upstream/AcqPack"]
+	path = lab-digital-twin/upstream/AcqPack
+	url = https://github.com/FordyceLab/AcqPack.git
